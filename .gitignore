@@ -1,0 +1,43 @@
+# 运行时数据（含聊天记录、图片，绝对不要提交）
+data/
+*.db
+*.db-wal
+*.db-shm
+guild1.db*
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 本地配置与密钥
+.env
+.env.local
+*.local.json
+
+# 大体积安装包（NapCat / QQ 客户端，自行下载）
+linux-amd64/*.zip
+linux-amd64/*.deb
+linux-amd64/wheels-*/
+
+# 备份与临时产物
+*.bak
+*.bak-*
+*.backup*
+*.before-*
+*.tmp
+*.preview.png
+backups/
+*.zip
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
